@@ -16,4 +16,20 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   var year = document.querySelector('[data-year]');
   if (year) year.textContent = new Date().getFullYear();
+
+  var filters = document.querySelectorAll('[data-food-filter]');
+  var foodCards = document.querySelectorAll('[data-food-category]');
+  filters.forEach(function (button) {
+    button.addEventListener('click', function () {
+      var selected = button.getAttribute('data-food-filter');
+      filters.forEach(function (item) {
+        var active = item === button;
+        item.classList.toggle('is-active', active);
+        item.setAttribute('aria-pressed', String(active));
+      });
+      foodCards.forEach(function (card) {
+        card.hidden = selected !== 'all' && card.getAttribute('data-food-category') !== selected;
+      });
+    });
+  });
 });
