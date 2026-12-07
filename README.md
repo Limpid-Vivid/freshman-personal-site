@@ -18,8 +18,8 @@
 
 ## 发布到 GitHub Pages
 
-将这 5 个 HTML 文件、`assets/` 和本说明文件一起推送到 GitHub 仓库，然后在仓库的 **Settings → Pages** 中选择从默认分支的根目录发布。发布完成后，访问链接通常是 `https://用户名.github.io/仓库名/`。
+本项目已推送至公开 GitHub 仓库，并启用 GitHub Pages。主页地址：<https://limpid-vivid.github.io/freshman-personal-site/>。
 
 ## 提交命名
 
-按课程要求，将网页文件夹打包为 `U202615123_鞠镇壕.zip`。发布完成后，将真实的 GitHub Pages 地址写入同名 `.url` 文件（`U202615123_鞠镇壕.url`）。
+按课程要求，将网页文件夹打包为 `U202615123_鞠镇壕.zip`。主页地址已写入同名 `.url` 文件（`U202615123_鞠镇壕.url`）。
